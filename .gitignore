@@ -1,0 +1,13 @@
+# Local input and exported login cookies
+/links.txt
+/www.youtube.com_cookies*.txt
+
+# Downloaded media and SQLite history (including journal, WAL and SHM)
+/downloads/
+/download_history.sqlite3
+/download_history.sqlite3-*
+
+# Local Python runtime files
+__pycache__/
+*.py[cod]
+/.venv/
